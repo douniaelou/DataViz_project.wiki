@@ -21,7 +21,10 @@ Il faut pour faire notre projet, combiner ses deux jeux de données afin de fair
 Nous avons pu trouver pas mal de jeux de données qui s'intéressent au meme sujet, donc au cas où nos données ne nous aident pas à bien expliquer et à bien atteindre nos objectifs, nous serons donc amenés à travailler avec les autres bases de données. 
 
 ### Travaux important liés au projet:
-
+https://buildfire.com/app-statistics/ 
+Le lien ci-dessus nous est vraiment utile car il donne une idée sur le type de graphique qu'il faut utiliser pour certaines représentations de KPI.
+https://www.klipfolio.com/blog/sales-kpis
+Ce 2eme lien nous permet d'avoir une vision plus vaste sur les informations cachées dans les indicateurs que vous voulons visualiser.
 
 ### Organisation
 La coordination entre les différents membres du groupe est faite par mail/discord. Le repository Github est accessible également par tous les membres.
