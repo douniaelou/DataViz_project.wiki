@@ -15,8 +15,15 @@ Avec plus de 2,7 milliards d'utilisateurs de smartphones à travers le monde, il
 Notre but dans ce projet est de visualiser les différents KPI classiques (Nombre de téléchargements par catégories/prix/nombres de téléchargement/taille d'application ...) et donc visualiser les différentes corrélations entre les différents types d'applications téléchargées  sur le système IOS. Nous pouvons aussi comparer les résultats avec les application sur Android ou en combinant les deux, par exemple. 
 
 ### À qui s’adresse la visualisation, quelles tâches seront effectuées à travers le projet ?
+La taille des appliations dépend-elle de la catégories ? Du Prix ?. La taille d'une application nous empêche-t-elle de la télécharger ?,... Nous répondrons à toutes ces questions à travers quelques visualisation de graph.
 
 Le public cible de cette visualisation est toute personne consommatrice d'application mobile. Ce travail peut servir aussi, pour les créateurs de ces applications comme outil d'aide à la prise de décision afin de cibler le maximum de consommateurs et de maximiser le profit.
+A l'aide de nos visualisation nous pouvons determiner les catégories d'applications les plus télécharger.
+Nous pouvons aussi visualiser l'importance du prix sur le nombre de télécharment, ou encore la taille moyenne des applications par catégories et encore bien d'autres. 
+On pourra aussi remarquer l'évolution du nombre de téléchargement au cours des années, cette dernière visualisation nous montrerons l'importance du monde digital.
+
+ 
+
 
 ### Sources de données choisies:
 Nous allons utilisé pour notre projet une base de donnée qu'on a pu obtenir du site Kaggle
