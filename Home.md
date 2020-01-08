@@ -14,17 +14,16 @@ Avec plus de 2,7 milliards d'utilisateurs de smartphones à travers le monde, il
 
 Notre but dans ce projet est de visualiser les différents KPI classiques (Nombre de téléchargements par catégories/prix/nombres de téléchargement/taille d'application ...) et donc visualiser les différentes corrélations entre les différents types d'applications téléchargées  sur le système IOS. Nous pouvons aussi comparer les résultats avec les application sur Android ou en combinant les deux, par exemple. 
 
-### À qui s’adresse la visualisation, quelles tâches seront effectuées au travers le projet ?
+### À qui s’adresse la visualisation, quelles tâches seront effectuées à travers le projet ?
 
 Le public cible de cette visualisation est toute personne consommatrice d'application mobile. Ce travail peut servir aussi, pour les créateurs de ces applications comme outil d'aide à la prise de décision afin de cibler le maximum de consommateurs et de maximiser le profit.
 
 ### Sources de données choisies:
-Principalement, nous allons utilisé pour notre projet 2 bases de données qu'on a pu obtenir du site Kaggle
-La première est la base de données des différentes applications sur le système Android et la deuxième est celle des applications présentes dans le système IOS.
+Nous allons utilisé pour notre projet une base de donnée qu'on a pu obtenir du site Kaggle
+qui est la base de données des différentes applications sur le système IOS.
 
-Il faut pour faire notre projet, combiner ses deux jeux de données afin de faire des études comparatives et générales
 
-Nous avons pu trouver pas mal de jeux de données qui s'intéressent au meme sujet, donc au cas où nos données ne nous aident pas à bien expliquer et à bien atteindre nos objectifs, nous serons donc amenés à travailler avec les autres bases de données. 
+Du fait que notre base de donnée n'est pas suffisament grande, nous avons pu trouver d'autres jeux de données qui s'intéressent au même sujet, et les avons rajouté à notre base. 
 
 ### Travaux important liés au projet:
 https://buildfire.com/app-statistics/ 
@@ -33,10 +32,12 @@ https://www.klipfolio.com/blog/sales-kpis
 Ce 2eme lien nous permet d'avoir une vision plus vaste sur les informations cachées dans les indicateurs que vous voulons visualiser.
 
 ### Organisation
-La coordination entre les différents membres du groupe est faite par mail/discord. Le repository Github est accessible également par tous les membres.
+La coordination entre les différents membres du groupe est faite par mail/discord et surtout avec un groupe WhatsApp pour discuter de l'avancement du projet. Le repository Github est accessible également par tous les membres.
 
 Des réunions seront prévus assez régulièrement pendant la période des vacances de Noel
 
 Tout le monde contribue à la conception et au code des visualisations. Nous utilisons les fonctions de suivi de projet de github pour évaluer en partie la contribution de chacun au projet.
+
+Nous avons reparties uniformément les rôles dans chaque tâche (Designer, Développer, Traiter et préparer nos données,...) afin de suivre au mieux le projet et d'apprendre tout au long de ce travail.
 
 
