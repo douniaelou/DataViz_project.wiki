@@ -2,9 +2,10 @@
 
 ## Document de cadrage:
 ### Groupe
-Yasar Mumin 
-Chnafy Mohamed
-El Ouaddane Dounia 
+Yasar Mumin /
+Chnafy Mohamed/
+El Ouaddane Dounia/
+Aksoy Cebrail 
 
 
 ### Problématique:
