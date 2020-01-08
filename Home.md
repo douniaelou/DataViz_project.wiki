@@ -1,6 +1,11 @@
 # Notre projet de Data visualisation 
 
 ## Document de cadrage:
+### Groupe
+Yasar Mumin 
+Chnafy Mohamed
+El Ouaddane Dounia 
+
 
 ### Problématique:
 
