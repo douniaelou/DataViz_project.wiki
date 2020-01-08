@@ -12,7 +12,7 @@ Aksoy Cebrail
 
 Avec plus de 2,7 milliards d'utilisateurs de smartphones à travers le monde, il n'est pas surprenant que l'industrie des applications mobiles soit en plein essor. L'utilisation des applications et la pénétration des smartphones continuent de croître à un rythme soutenu, sans aucun signe de ralentissement dans un avenir prévisible.
 
-Notre but dans ce projet est de visualiser les différents KPI classiques (Nombre de téléchargements par catégories/sexe/taille d'application ...) et donc visualiser les différentes corrélations entre les différents types d'applications téléchargées ( que ce soit sur le système IOS ou Android ou en combinant les deux ), par exemple. 
+Notre but dans ce projet est de visualiser les différents KPI classiques (Nombre de téléchargements par catégories/prix/nombres de téléchargement/taille d'application ...) et donc visualiser les différentes corrélations entre les différents types d'applications téléchargées ( que ce soit sur le système IOS ou Android ou en combinant les deux ), par exemple. 
 
 ### À qui s’adresse la visualisation, quelles tâches seront effectuées au travers le projet ?
 
