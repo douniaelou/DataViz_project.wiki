@@ -27,7 +27,9 @@ On pourra aussi remarquer l'évolution du nombre de téléchargement au cours de
 
 ### Sources de données choisies:
 Nous allons utilisé pour notre projet une base de donnée qu'on a pu obtenir du site Kaggle
-qui est la base de données des différentes applications sur le système IOS.
+qui est la base de données des différentes applications sur le système IOS. Les limites que nous rencontrerons seront la taille de cette base. L'intérêt principal est l'homogénéité des données visible sur nos graph.
+
+Pour éviter de rencontrer des problème lié au données nous les avons enregister nettoyer et traiter avant de les utiliser pour nos graphiques. Si nécessaire nous pourrons fusionner (ou pas) les données du système IOS avec le système Android.
 
 
 Du fait que notre base de donnée n'est pas suffisament grande, nous avons pu trouver d'autres jeux de données qui s'intéressent au même sujet, et les avons rajouté à notre base. 
